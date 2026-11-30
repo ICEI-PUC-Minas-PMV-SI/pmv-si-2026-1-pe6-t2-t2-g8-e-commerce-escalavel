@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 23/11/2026 00:31
+**Última atualização:** 30/11/2026 00:31
 
 ---
 
@@ -17,14 +17,14 @@
 | Vitor Linas           |        47 |      2220 |       711 |         23 |             20 |               4 |
 | gabriel               |        22 |     10110 |      2055 |        106 |              3 |               1 |
 | gabrielcambraia       |        27 |       960 |        59 |          5 |             14 |               4 |
-| github-actions[bot]   |       200 |      1585 |      1547 |          3 |            195 |               1 |
+| github-actions[bot]   |       201 |      1589 |      1551 |          3 |            196 |               1 |
 | github-classroom[bot] |         1 |      2152 |         0 |         45 |              1 |              13 |
 | nicolaspborges96      |        78 |     47103 |     18538 |        343 |             30 |               8 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-11-16**: github-actions[bot]: 1
+**2026-11-16**: github-actions[bot]: 2
 
 **2026-11-02**: github-actions[bot]: 1
 
@@ -65,8 +65,6 @@
 **2026-06-22**: github-actions[bot]: 1
 
 **2026-06-15**: gabrielcambraia: 1, github-actions[bot]: 3, nicolaspborges96: 1
-
-**2026-06-08**: HgBertani: 4, Hugo Freitas: 2, João Gabriel Perez: 2, gabriel: 3, gabrielcambraia: 1, github-actions[bot]: 15, nicolaspborges96: 11
 
 
 
